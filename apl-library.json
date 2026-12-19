@@ -1,0 +1,20 @@
+{
+  "name": "bottlenose",
+  "package": "bottlenose",
+  "version": "1.0.0",
+  "title": "مكتبة bottlenose للغة APL",
+  "description": "مكتبة bottlenose للغة APL. كلمات عربية للغة APL تلف حزمة bottlenose.",
+  "entry": "bottlenose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bottlenose"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bottlenose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bottlenose"
+}
